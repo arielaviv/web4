@@ -1,0 +1,15 @@
+.error-message-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px);
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 1rem;
+  background: #18181b;
+  border: 1px solid #3f3f46;
+  padding: 16px 28px;
+  border-radius: 8px;
+}
