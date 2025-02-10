@@ -1,0 +1,71 @@
+.post-detail-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.post-detail h1 {
+  color: #f4f4f5;
+  margin-bottom: 16px;
+}
+
+.post-detail-content {
+  color: #e4e4e7;
+  line-height: 1.7;
+  font-size: 1rem;
+  white-space: pre-wrap;
+}
+
+.post-detail-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.post-detail-actions .edit-btn {
+  background: none;
+  border: 1px solid #3f3f46;
+  color: #a1a1aa;
+  padding: 6px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.post-detail-actions .edit-btn:hover {
+  background: #27272a;
+  color: #f4f4f5;
+}
+
+.post-detail-actions .delete-btn {
+  background: none;
+  border: 1px solid #3f3f46;
+  color: #a1a1aa;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.post-detail-actions .delete-btn:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.comments-section {
+  margin-top: 40px;
+}
+
+.comments-section h2 {
+  color: #f4f4f5;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
