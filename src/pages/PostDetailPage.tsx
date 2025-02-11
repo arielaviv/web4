@@ -38,6 +38,7 @@ const PostDetailPage = () => {
   }, [id]);
 
   const handleDeletePost = async () => {
+    if (!window.confirm("Delete this post?")) return;
     try {
       await deletePost(id!);
       navigate("/");

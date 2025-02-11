@@ -31,6 +31,7 @@ const CommentItem = ({ comment, onDeleted, onUpdated }: CommentItemProps) => {
   };
 
   const handleDelete = async () => {
+    if (!window.confirm("Delete this comment?")) return;
     try {
       await deleteComment(comment._id);
       onDeleted(comment._id);
