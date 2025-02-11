@@ -1,0 +1,39 @@
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.comment-form textarea {
+  background: #0c0c0f;
+  border: 1px solid #3f3f46;
+  color: #f4f4f5;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #a1a1aa;
+}
+
+.comment-form button {
+  align-self: flex-end;
+  background: #f4f4f5;
+  color: #0c0c0f;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.comment-form button:hover {
+  opacity: 0.85;
+}
